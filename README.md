@@ -57,6 +57,8 @@ We will continue to update this list with the latest resources. If you find any 
 
 - [Lee2025] Enhancing Hallucination Detection via Future Context, in *Arxiv*, 2025. [\[paper\]](https://arxiv.org/abs/2507.20546)[\[code\]]() 
 
+- [Song2026] PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews in *Arxiv*, 2026. [\[paper\]](https://arxiv.org/abs/2610.21046)[\[code\]](https://github.com/OpenLAIR/PremiseCheck)
+
 ### Uncertainty Analysis 
 
 - [Zhang2023] Enhancing Uncertainty-Based Hallucination Detection with Stronger Focus in *EMNLP*, 2023. [\[paper\]](https://aclanthology.org/2023.emnlp-main.58v2.pdf)[\[code\]](https://github.com/zthang/focus) 
